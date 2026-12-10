@@ -1,0 +1,71 @@
+/* Broke and Quiet palette for Zen's browser chrome. */
+:root {
+    --thpm-bg: #15231d;
+    --thpm-surface: #1e3028;
+    --thpm-sunken: #0d1713;
+    --thpm-selection: #252b52;
+    --thpm-fg: #dfe6d6;
+    --thpm-bright: #f7f8ea;
+    --thpm-muted: #86988e;
+    --thpm-accent: #ff574e;
+
+    --zen-colors-primary: var(--thpm-bg) !important;
+    --zen-colors-secondary: var(--thpm-surface) !important;
+    --zen-colors-tertiary: var(--thpm-sunken) !important;
+    --zen-colors-border: var(--thpm-accent) !important;
+    --zen-main-browser-background: var(--thpm-bg) !important;
+    --lwt-accent-color: var(--thpm-bg) !important;
+    --lwt-text-color: var(--thpm-fg) !important;
+    --lwt-sidebar-background-color: var(--thpm-bg) !important;
+    --lwt-sidebar-text-color: var(--thpm-fg) !important;
+    --toolbar-bgcolor: var(--thpm-bg) !important;
+    --toolbar-color: var(--thpm-fg) !important;
+    --toolbar-field-background-color: var(--thpm-surface) !important;
+    --toolbar-field-color: var(--thpm-bright) !important;
+    --arrowpanel-background: var(--thpm-sunken) !important;
+    --arrowpanel-color: var(--thpm-fg) !important;
+    --in-content-page-background: var(--thpm-bg) !important;
+    --focus-outline-color: #ff574e !important;
+}
+
+#main-window,
+#navigator-toolbox,
+#titlebar,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#zen-sidebar-top-buttons,
+#zen-sidebar-foot-buttons,
+#zen-appcontent-wrapper {
+    background-color: var(--thpm-bg) !important;
+    color: var(--thpm-fg) !important;
+    border-color: var(--thpm-accent) !important;
+}
+
+#urlbar-background,
+#searchbar {
+    background-color: var(--thpm-surface) !important;
+    color: var(--thpm-bright) !important;
+    border: 1px solid var(--thpm-accent) !important;
+}
+
+#urlbar[focused="true"] #urlbar-background,
+#searchbar:focus-within {
+    border-color: #ff574e !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+    background-color: var(--thpm-selection) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-label {
+    color: var(--thpm-bright) !important;
+}
+
+#zen-sidebar-top-buttons toolbarbutton,
+#zen-sidebar-foot-buttons toolbarbutton,
+#nav-bar toolbarbutton,
+#TabsToolbar toolbarbutton {
+    color: var(--thpm-fg) !important;
+    fill: var(--thpm-accent) !important;
+}

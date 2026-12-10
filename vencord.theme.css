@@ -1,0 +1,108 @@
+/**
+ * @name Broke and Quiet
+ * @description Dark green studio, phosphor white and signal red for Discord.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #0d1713;
+    --text-1: #dfe6d6;
+    --text-2: #dfe6d6;
+    --text-3: #dfe6d6;
+    --text-4: #bcc8bb;
+    --text-5: #bcc8bb;
+    --bg-1: #2d4539;
+    --bg-2: #1e3028;
+    --bg-3: #15231d;
+    --bg-4: #0d1713;
+    --hover: #1e3028;
+    --active: #252b52;
+    --active-2: #252b52;
+    --message-hover: #1e3028;
+    --accent-new: #ff574e;
+    --accent-1: #ff574e;
+    --accent-2: #ff574e;
+    --accent-3: #ff574e;
+    --accent-4: #ff574e;
+    --accent-5: #ff574e;
+    --red-1: #f97762;
+    --red-2: #f97762;
+    --red-3: #f97762;
+    --red-4: #f97762;
+    --red-5: #f97762;
+    --green-1: #5fd68f;
+    --green-2: #5fd68f;
+    --green-3: #5fd68f;
+    --green-4: #5fd68f;
+    --green-5: #5fd68f;
+    --blue-1: #3fa17e;
+    --blue-2: #3fa17e;
+    --blue-3: #3fa17e;
+    --blue-4: #3fa17e;
+    --blue-5: #3fa17e;
+    --yellow-1: #c4f2ae;
+    --yellow-2: #c4f2ae;
+    --yellow-3: #c4f2ae;
+    --yellow-4: #c4f2ae;
+    --yellow-5: #c4f2ae;
+    --purple-1: #96a4f4;
+    --purple-2: #96a4f4;
+    --purple-3: #96a4f4;
+    --purple-4: #96a4f4;
+    --purple-5: #96a4f4;
+    --button-outline-brand-background-hover: #1e3028;
+    --button-outline-brand-border-active: #ff574e;
+    --control-brand-foreground-new: #ff574e;
+    --control-secondary-background-active: #1e3028;
+    --control-critical-secondary-background-active: #1e3028;
+    --control-overlay-secondary-background-active: #1e3028;
+    --control-overlay-secondary-background-default: #1e3028;
+    --control-overlay-secondary-background-hover: #1e3028;
+    --redesign-button-active-background: #ff574e;
+    --redesign-button-active-pressed-background: #ff574e;
+    --redesign-button-active-text: #0d1713;
+    --redesign-button-danger-background: #f97762;
+    --redesign-button-destructive-background: #f97762;
+    --redesign-button-destructive-pressed-background: #f97762;
+    --redesign-button-destructive-text: #0d1713;
+    --redesign-button-overlay-alpha-background: #1e3028;
+    --redesign-button-overlay-alpha-pressed-background: #1e3028;
+    --redesign-button-overlay-alpha-text: #f7f8ea;
+    --redesign-button-positive-background: #5fd68f;
+    --redesign-button-premium-primary-pink-for-gradient: #ff574e;
+    --redesign-button-premium-primary-pressed-background: #ff574e;
+    --redesign-button-premium-primary-purple-for-gradient: #ff574e;
+    --redesign-button-premium-primary-purple-for-gradient-2: #ff574e;
+    --redesign-button-primary-alt-border: #ff574e;
+    --redesign-button-primary-background: #ff574e;
+    --redesign-button-primary-overlay-background: #1e3028;
+    --redesign-button-primary-overlay-pressed-background: #1e3028;
+    --redesign-button-primary-overlay-text: #f7f8ea;
+    --redesign-button-primary-pressed-background: #ff574e;
+    --redesign-button-primary-text: #0d1713;
+    --redesign-button-secondary-background: #1e3028;
+    --redesign-button-secondary-border: #ff574e;
+    --redesign-button-secondary-overlay-background: #1e3028;
+    --redesign-button-secondary-overlay-pressed-background: #1e3028;
+    --redesign-button-secondary-overlay-text: #f7f8ea;
+    --redesign-button-secondary-pressed-background: #1e3028;
+    --redesign-button-secondary-pressed-border: #ff574e;
+    --redesign-button-secondary-text: #f7f8ea;
+    --redesign-button-selected-background: #252b52;
+    --redesign-button-selected-pressed-background: #252b52;
+    --redesign-button-selected-text: #f7f8ea;
+    --redesign-button-tertiary-background: #1e3028;
+    --redesign-button-tertiary-pressed-background: #1e3028;
+    --redesign-button-tertiary-pressed-text: #f7f8ea;
+    --redesign-button-tertiary-text: #f7f8ea;
+}

@@ -1,0 +1,8 @@
+# cliamp theme - Broke and Quiet
+# thpm:cliamp-use-native
+accent = "#ff574e"
+bright_fg = "#f7f8ea"
+fg = "#86988e"
+green = "#3fa17e"
+yellow = "#c4f2ae"
+red = "#f97762"

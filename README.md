@@ -14,7 +14,7 @@ It is made from two worlds by the same director: the lonely rooms of Mr. Robot a
 
 ## Install
 
-<pre><code>omarchy-theme-install https://github.com/Devis99/omarchy-broke-and-quiet-theme</code></pre>
+<pre><code>omarchy theme install https://github.com/Devis99/omarchy-broke-and-quiet-theme</code></pre>
 
 ## What's Included
 
@@ -74,4 +74,4 @@ This is a free fan project with no connection to the makers of Mr. Robot or Pani
 
 ---
 
-<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="backgrounds/SOURCES.md">backgrounds/SOURCES.md</a> · MIT License for the theme files; the pictures from Mr are not covered (see <a href="LICENSE">LICENSE</a>)</sub>
+<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="SOURCES.md">SOURCES.md</a> · MIT License for the theme files; the pictures from Mr. Robot and Panic Carefully are not covered (see <a href="LICENSE">LICENSE</a>)</sub>
